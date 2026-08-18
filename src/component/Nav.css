@@ -107,7 +107,20 @@ nav ul li a.active {
   height: 3px;
   background-color: var(--white);
   border-radius: 3px;
-  transition: 0.2s;
+  transition: all 0.3s ease-in-out;
+}
+
+/* When hamburger has "open" class, turn into X */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(6px,6px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px,-5px);
 }
 
 /* Mobile */
@@ -123,6 +136,7 @@ nav ul li a.active {
     padding: 1.5rem;
     gap: 1rem;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: all 1s ease-out;
   }
   
   nav ul.open {

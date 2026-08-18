@@ -6,6 +6,16 @@ import "./Nav.css"
 
 function Nav() {
   const [ activeLink, setActiveLink ] = useState("Home")
+  const [ isOpen , setIsOpen] = useState(false)
+
+  function handleClick(item) {
+    setActiveLink(item)
+    setIsOpen(false)
+  }
+
+  function toggle() {
+    setIsOpen(!isOpen)
+  }
     
   return (
     <header>
@@ -16,13 +26,16 @@ function Nav() {
         <h2>Travel Explorer</h2>
       </div>
       <nav>
-        <ul>
+        <ul className={isOpen ? "open" : ""}>
           {["Home","Destinations","Favorites"].map((item) => (
             <li key={item}>
               <a 
                 href="#"
                 className = {activeLink === item ? "active" : ""}
-                onClick={() => setActiveLink(item)}
+                onClick={(e) => {
+                  e.preventDefault()
+                  handleClick(item)
+                }}
               >
                 {item}
               </a>
@@ -38,7 +51,7 @@ function Nav() {
             width = "40"
           />
         </div>
-        <div className="hamburger">
+        <div className={`hamburger ${isOpen ? "open" : ""}`} onClick={toggle}>
           <span></span>
           <span></span>
           <span></span>
