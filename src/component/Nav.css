@@ -12,3 +12,129 @@
   --heart: #EF4444;           /* favorite heart icon (active state) */
   --border: #E5E7EB;          
 }
+
+/* Nav.css */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 70px;
+  background-color: var(--navy);
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navLogo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.navIcon {
+  color: var(--accent-gold);
+  width: 28px;
+  height: 28px;
+}
+
+.navLogo h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+  color: var(--primary-light);
+}
+
+nav ul li a.active {
+  color: var(--accent-gold);
+  border-bottom-color: var(--accent-gold);
+}
+
+.rig {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.account img {
+  border-radius: 50%;
+  border: 2px solid var(--primary-light);
+  cursor: pointer;
+  transition: border-color 0.2s;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.account img:hover {
+  border-color: var(--accent-gold);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 29px;
+  height: 3px;
+  background-color: var(--white);
+  border-radius: 3px;
+  transition: 0.2s;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background-color: var(--navy);
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem;
+    gap: 1rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  
+  nav ul.open {
+    display: flex;
+  }
+
+  .account img {
+    display: none;
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+}
+

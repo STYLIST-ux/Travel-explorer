@@ -1,0 +1,61 @@
+/* 1. Import Poppins from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* 2. Your root variables (copied from your design) */
+:root {
+  --primary: #6C5CE7;
+  --primary-dark: #5B4FD1;
+  --primary-light: #EDEBFC;
+  --navy: #16213E;
+  --accent-gold: #F5A623;
+  --bg: #F5F5FA;
+  --white: #FFFFFF;
+  --text-dark: #1E1B2E;
+  --text-muted: #6B7280;
+  --star: #F5A623;
+  --heart: #EF4444;
+  --border: #E5E7EB;
+
+  /* Bonus – I'd add a subtle shadow for cards */
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 3. Global reset & base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 4. Smooth scrolling (optional, but feels nice) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 5. Utility: container for max-width (optional) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* 6. Link defaults (clean) */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 7. Button / input reset (optional, helps consistency) */
+button,
+input {
+  font-family: inherit;
+}

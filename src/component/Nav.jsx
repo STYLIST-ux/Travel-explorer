@@ -1,8 +1,12 @@
+import { useState } from "react"
 import { Plane } from "lucide-react"
 import profileImage from "../assets/profile.png"
+import "./Nav.css"
 
 
 function Nav() {
+  const [ activeLink, setActiveLink ] = useState("Home")
+    
   return (
     <header>
       <div className="navLogo">
@@ -13,15 +17,17 @@ function Nav() {
       </div>
       <nav>
         <ul>
-          <li>
-            <a href="#" target="_blank">Home</a>
-          </li>
-          <li>
-            <a href="#" target="_blank">Destinations</a>
-          </li>
-          <li>
-            <a href="#" target="_blank">Favorites</a>
-          </li>
+          {["Home","Destinations","Favorites"].map((item) => (
+            <li key={item}>
+              <a 
+                href="#"
+                className = {activeLink === item ? "active" : ""}
+                onClick={() => setActiveLink(item)}
+              >
+                {item}
+              </a>
+            </li>
+          ))}
         </ul>
       </nav>
       <div className="rig">
