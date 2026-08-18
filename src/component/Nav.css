@@ -1,0 +1,14 @@
+:root {
+  --primary: #6C5CE7;         /* buttons, nav active link accent alt */
+  --primary-dark: #5B4FD1;    /* Search button, View Favorites button */
+  --primary-light: #EDEBFC;   /* "Plan your next trip" banner background */
+  --navy: #16213E;            /* navbar background */
+  --accent-gold: #F5A623;     /* logo icon, active nav link "Home" */
+  --bg: #F5F5FA;              /* page background */
+  --white: #FFFFFF;           /* card backgrounds */
+  --text-dark: #1E1B2E;       /* headings */
+  --text-muted: #6B7280;      /* location, subtext */
+  --star: #F5A623;            /* rating stars */
+  --heart: #EF4444;           /* favorite heart icon (active state) */
+  --border: #E5E7EB;          
+}
