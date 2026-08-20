@@ -1,0 +1,65 @@
+.plan-banner {
+  background: var(--primary-light);
+  padding: 4rem 2rem;
+  margin: 3rem 0;
+  text-align: center;
+  border-radius: 1rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.plan-banner h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.plan-banner p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.plan-banner .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--primary-dark);
+  color: var(--white);
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s ease, gap 0.3s ease;
+}
+
+.plan-banner .btn:hover {
+  background: var(--primary);
+  gap: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .plan-banner {
+    padding: 2.5rem 1rem;
+    margin: 2rem 0;
+    border-radius: 0.5rem;
+  }
+
+  .plan-banner h2 {
+    font-size: 1.6rem;
+  }
+
+  .plan-banner p {
+    font-size: 1rem;
+  }
+
+  .plan-banner .btn {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}

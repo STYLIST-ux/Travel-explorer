@@ -1,4 +1,4 @@
-export const destinations = [
+const destinationData = [
   {
     id: 1,
     name: "Paris",
@@ -36,3 +36,5 @@ export const destinations = [
     favorite: false,
   },
 ];
+
+export default destinationData
